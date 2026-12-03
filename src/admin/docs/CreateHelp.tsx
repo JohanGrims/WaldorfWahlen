@@ -2,7 +2,7 @@ import { doc, serverTimestamp, setDoc, Timestamp } from "firebase/firestore";
 import { snackbar } from "mdui";
 import React from "react";
 import Markdown from "react-markdown";
-import { useLoaderData, useNavigate } from "react-router-dom";
+import { useLoaderData, useNavigate } from "react-router";
 import { auth, db } from "../../firebase";
 
 export default function CreateHelp() {

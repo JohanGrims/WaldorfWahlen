@@ -20,7 +20,7 @@ import {
   DocumentData,
   Timestamp,
 } from "firebase/firestore";
-import { LoaderFunctionArgs, useLoaderData } from "react-router-dom";
+import { LoaderFunctionArgs, useLoaderData } from "react-router";
 import { db } from "../../firebase";
 import html2canvas from "html2canvas";
 import { snackbar } from "mdui";

@@ -1,12 +1,12 @@
 import { onAuthStateChanged, User } from "firebase/auth";
 import React from "react";
-import { Outlet, useRevalidator } from "react-router-dom";
+import { Outlet, useRevalidator } from "react-router";
 import { auth, db } from "../firebase";
 
 import "./admin.css";
 
 import { alert, confirm, snackbar } from "mdui";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import Login from "./auth/Login";
 import DrawerList from "./navigation/DrawerList";
 import { doc, getDoc, DocumentData } from "firebase/firestore";

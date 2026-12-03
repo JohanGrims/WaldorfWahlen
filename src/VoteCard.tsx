@@ -3,7 +3,7 @@ import { useNavigate } from "react-router";
 
 // Placeholder for mdui-card or similar if it's not a standard HTML element.
 // If mdui-card is a custom element, ensure it's used correctly.
-// For navigation, ideally use Link from react-router-dom if appropriate,
+// For navigation, ideally use Link from react-router if appropriate,
 // otherwise a simple href.
 
 import { Timestamp } from "firebase/firestore";

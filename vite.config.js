@@ -74,7 +74,7 @@ const dependencies = [
 // Add common large libraries that might not be direct dependencies
 const commonLargePackages = [
   "react-dom",
-  "react-router-dom",
+  "react-router",
   "firebase",
   "lodash",
   "rxjs",

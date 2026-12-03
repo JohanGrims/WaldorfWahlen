@@ -1,7 +1,7 @@
 import { doc, getDoc, DocumentData, Timestamp } from "firebase/firestore";
 import { snackbar } from "mdui";
 import React from "react";
-import { useLocation, useNavigate, useParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams } from "react-router";
 import { db } from "../../firebase";
 import { DrawerItem } from "./components";
 

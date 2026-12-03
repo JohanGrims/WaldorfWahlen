@@ -6,7 +6,7 @@ import {
   getDoc,
   doc,
 } from "firebase/firestore";
-import { useLoaderData } from "react-router-dom";
+import { useLoaderData } from "react-router";
 import { db } from "./firebase";
 import VoteCard from "./VoteCard";
 

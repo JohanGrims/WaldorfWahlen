@@ -1,6 +1,6 @@
 import React from "react";
 import { VoteData, ChoiceData, OptionData } from "./types";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { Line } from "react-chartjs-2";
 import {
   Chart as ChartJS,

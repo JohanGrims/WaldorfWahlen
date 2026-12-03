@@ -1,5 +1,5 @@
 import React from "react";
-import { useLoaderData, useNavigate } from "react-router-dom";
+import { useLoaderData, useNavigate } from "react-router";
 import { Timestamp, DocumentData } from "firebase/firestore";
 import { formatBerlinTimestamp } from "./utils/date";
 

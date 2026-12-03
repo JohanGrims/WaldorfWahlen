@@ -7,7 +7,7 @@ import {
 } from "firebase/firestore";
 import { snackbar } from "mdui";
 import React from "react";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router";
 import { auth, db } from "../../firebase";
 import { DrawerItem } from "./components";
 import VoteDrawer from "./VoteDrawer";

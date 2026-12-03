@@ -1,7 +1,7 @@
 import { addDoc, collection, doc, setDoc, getDocs } from "firebase/firestore";
 import React, { useState } from "react";
 import { db } from "./firebase";
-import { useLoaderData, useNavigate, useParams } from "react-router-dom";
+import { useLoaderData, useNavigate, useParams } from "react-router";
 import { alert, confirm, breakpoint, snackbar } from "mdui";
 import CheckItem from "./CheckItem";
 import { formatGrades } from "./utils/format";

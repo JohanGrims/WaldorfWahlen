@@ -3,7 +3,7 @@ import {
   LoaderFunctionArgs,
   useLoaderData,
   useNavigate,
-} from "react-router-dom";
+} from "react-router";
 import { db } from "../../firebase";
 import { formatBerlinDate } from "../../utils/date";
 

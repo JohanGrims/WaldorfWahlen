@@ -3,7 +3,7 @@ import { auth, db } from "../../firebase";
 
 import React from "react";
 import Markdown from "react-markdown";
-import { useLoaderData, useNavigate } from "react-router-dom";
+import { useLoaderData, useNavigate } from "react-router";
 
 export default function ReleaseNotes() {
   const { releaseNotes } = useLoaderData() as {

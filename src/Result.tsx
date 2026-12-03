@@ -6,7 +6,7 @@ import {
   DocumentData,
 } from "firebase/firestore";
 import React from "react";
-import { useLoaderData, useNavigate, useParams } from "react-router-dom";
+import { useLoaderData, useNavigate, useParams } from "react-router";
 import { db } from "./firebase";
 
 
