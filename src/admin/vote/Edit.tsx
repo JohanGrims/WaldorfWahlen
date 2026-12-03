@@ -12,12 +12,12 @@ import {
   LoaderFunctionArgs,
   useLoaderData,
   useRevalidator,
-} from "react-router-dom";
+} from "react-router";
 import { db } from "../../firebase";
 
 import { confirm, snackbar } from "mdui";
 import React from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { deepEqual, generateRandomHash } from "../utils";
 
 interface ProposeField {

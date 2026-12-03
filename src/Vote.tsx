@@ -14,12 +14,12 @@ import {
   useLoaderData,
   useNavigate,
   useParams,
-} from "react-router-dom";
+} from "react-router";
 import { db, functions } from "./firebase";
 
 import { alert, breakpoint, confirm, prompt, snackbar } from "mdui";
 import { formatBerlinTimestamp } from "./utils/date";
-import { redirect } from "react-router-dom";
+import { redirect } from "react-router";
 import { capitalizeWords } from "./admin/utils";
 import { formatGrades } from "./utils/format";
 import CheckItem from "./CheckItem";

@@ -12,7 +12,7 @@ import {
   LoaderFunctionArgs,
   useLoaderData,
   useRevalidator,
-} from "react-router-dom";
+} from "react-router";
 import { db } from "../../firebase";
 import { Choice, Class, Option, Vote } from "../../types";
 

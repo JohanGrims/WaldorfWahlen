@@ -1,5 +1,5 @@
 import { doc, getDoc, Timestamp, DocumentData } from "firebase/firestore";
-import { redirect } from "react-router-dom";
+import { redirect } from "react-router";
 import { db } from "./firebase";
 
 interface VoteData extends DocumentData {

@@ -2,7 +2,7 @@ import { addDoc, collection, doc, setDoc, Timestamp, getDocs } from "firebase/fi
 import { alert, confirm, prompt, snackbar } from "mdui";
 import { parseBerlinDateTime, formatBerlinDate, tryParseToBerlinDatetimeLocal } from "../utils/date";
 import React from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router";
 import { db } from "../firebase";
 import { formatGrades } from "../utils/format";
 import { generateRandomHash } from "./utils";

@@ -1,4 +1,4 @@
-import { useLoaderData } from "react-router-dom";
+import { useLoaderData } from "react-router";
 import React from "react";
 import { collection, getDocs } from "firebase/firestore";
 import { db } from "../firebase";

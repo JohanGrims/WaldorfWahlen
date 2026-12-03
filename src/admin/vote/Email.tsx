@@ -5,7 +5,7 @@ import {
   Timestamp,
 } from "firebase/firestore";
 import React from "react";
-import { useLoaderData, useParams } from "react-router-dom";
+import { useLoaderData, useParams } from "react-router";
 import { db, auth, functions } from "../../firebase";
 import { alert, prompt, snackbar } from "mdui";
 import { httpsCallable } from "firebase/functions";

@@ -1,6 +1,6 @@
 import { collection, getDocs, doc, updateDoc, getDoc } from "firebase/firestore";
 import React from "react";
-import { Link, LoaderFunctionArgs, useLoaderData, useParams, useRevalidator } from "react-router-dom";
+import { Link, LoaderFunctionArgs, useLoaderData, useParams, useRevalidator } from "react-router";
 import { snackbar } from "mdui";
 import { db } from "../../firebase";
 import { Class, Student } from "../../types";

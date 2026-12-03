@@ -1,6 +1,6 @@
 import React from "react";
 import QRCode from "react-qr-code";
-import { useLoaderData, useParams } from "react-router-dom";
+import { useLoaderData, useParams } from "react-router";
 import { Vote } from "../../types";
 
 import jsPDF from "jspdf";

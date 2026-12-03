@@ -1,7 +1,7 @@
 import { doc, getDoc, Timestamp } from "firebase/firestore";
 import React from "react";
 import Markdown from "react-markdown";
-import { Link, useLoaderData, useNavigate } from "react-router-dom";
+import { Link, useLoaderData, useNavigate } from "react-router";
 import { auth, db } from "../../firebase";
 
 export default function Help() {

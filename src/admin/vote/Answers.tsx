@@ -17,7 +17,7 @@ import {
   useRevalidator,
   useParams,
   LoaderFunctionArgs,
-} from "react-router-dom";
+} from "react-router";
 import { db } from "../../firebase";
 
 interface VoteData extends DocumentData {

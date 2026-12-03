@@ -12,7 +12,7 @@ import {
   useLoaderData,
   useNavigate,
   useParams,
-} from "react-router-dom";
+} from "react-router";
 import { db } from "../../firebase";
 
 import { toBerlinDatetimeLocal, parseBerlinDateTime } from "../../utils/date";

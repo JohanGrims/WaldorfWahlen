@@ -10,7 +10,7 @@ import {
   LoaderFunctionArgs,
   useLoaderData,
   useRevalidator,
-} from "react-router-dom";
+} from "react-router";
 import { auth, db } from "../../firebase";
 
 import { confirm, prompt, snackbar } from "mdui";
