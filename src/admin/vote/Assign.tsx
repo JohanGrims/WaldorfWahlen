@@ -147,16 +147,19 @@ export default function Assign() {
   const [selectedMissing, setSelectedMissing] = React.useState<string[]>([]);
 
   function setCloudResults() {
-    let newResults: Record<string, string> = {};
+    const choiceIds = new Set(localChoices.map((choice) => choice.id));
+    const newResults: Record<string, string> = {};
 
     cloudResults.forEach((result) => {
-      newResults[result.id] = result.result;
+      if (choiceIds.has(result.id)) {
+        newResults[result.id] = result.result;
+      }
     });
 
     // assign other results to first choice
     localChoices.forEach((choice) => {
       if (!newResults[choice.id]) {
-        newResults[choice.id] = choice.selected[0];
+        newResults[choice.id] = (choice.selected || [])[0];
       }
     });
     setResults(newResults);

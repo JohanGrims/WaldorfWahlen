@@ -28,16 +28,19 @@ export default function ProjectView({
   const [viewMode, setViewMode] = useState<"single" | "grid">("grid");
   const [activeTab, setActiveTab] = useState(options[0]?.id || "");
 
-  const sortedResults = Object.entries(results).sort(([keyA], [keyB]) => {
-    const choiceA = choices.find((c) => c.id === keyA);
-    const choiceB = choices.find((c) => c.id === keyB);
-    const gradeA = Number(choiceA?.grade) || 0;
-    const gradeB = Number(choiceB?.grade) || 0;
-    if (gradeA !== gradeB) return gradeA - gradeB;
-    const nameA = choiceA?.name?.toLowerCase() || "";
-    const nameB = choiceB?.name?.toLowerCase() || "";
-    return nameA.localeCompare(nameB);
-  });
+  const choiceIds = new Set(choices.map((c) => c.id));
+  const sortedResults = Object.entries(results)
+    .filter(([key]) => choiceIds.has(key))
+    .sort(([keyA], [keyB]) => {
+      const choiceA = choices.find((c) => c.id === keyA);
+      const choiceB = choices.find((c) => c.id === keyB);
+      const gradeA = Number(choiceA?.grade) || 0;
+      const gradeB = Number(choiceB?.grade) || 0;
+      if (gradeA !== gradeB) return gradeA - gradeB;
+      const nameA = choiceA?.name?.toLowerCase() || "";
+      const nameB = choiceB?.name?.toLowerCase() || "";
+      return nameA.localeCompare(nameB);
+    });
 
   const renderProjectTable = (option: OptionData) => {
     const assignedCount = sortedResults.filter(([, value]) => value === option.id).length;
