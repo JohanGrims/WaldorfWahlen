@@ -203,7 +203,7 @@ export default function Assign() {
         let selectedToSend = choice.selected || [];
         
         // If a non-voter was manually assigned locally, tell the solver to lock them into that project
-        if (selectedToSend.length === 0 && results[choice.id]) {
+        if (selectedToSend.length === 0 && results && results[choice.id]) {
           selectedToSend = [results[choice.id]];
         }
 
